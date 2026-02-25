@@ -493,10 +493,9 @@ Contributors are recognized in our community and may be featured in:
 
 ## 💬 Community Support
 
-- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/K-Dense-AI/claude-scientific-skills/issues)
-- 💡 **Feature Requests**: [Submit a feature request](https://github.com/K-Dense-AI/claude-scientific-skills/issues/new)
-- 🌐 **Slack Community**: [Join our Slack](https://join.slack.com/t/k-densecommunity/shared_invite/zt-3iajtyls1-EwmkwIZk0g_o74311Tkf5g)
-- 💼 **Enterprise Support**: Contact [K-Dense](https://k-dense.ai/) for commercial support
+- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/xjtulyc/MedgeClaw/issues)
+- 💡 **Feature Requests**: [Submit a feature request](https://github.com/xjtulyc/MedgeClaw/issues/new)
+- 💼 **Enterprise Support**: Contact [K-Dense](https://www.medgeai.cn/) for commercial support
 
 ---
 
@@ -504,7 +503,7 @@ Contributors are recognized in our community and may be featured in:
 
 This project is licensed under the **MIT License**.
 
-**Copyright © 2026 K-Dense Inc.** ([k-dense.ai](https://k-dense.ai/))
+**Copyright © 2026 K-Dense Inc.** ([medgeai.cn](https://www.medgeai.cn/))
 
 ### Key Points:
 - ✅ Free for any use (commercial and noncommercial)
@@ -535,13 +534,6 @@ If you use MedgeClaw in your research or project, please cite it as:
 }
 ```
 
-**APA**:
-```
-K-Dense Inc. (2026). Claude Scientific Skills: A comprehensive collection of 
-scientific tools for Claude AI [Computer software]. 
-https://github.com/K-Dense-AI/claude-scientific-skills
-```
-
 ---
 
 ## ⭐ Support the Open Source Community
@@ -559,4 +551,4 @@ If you find value in this repository, please consider supporting the projects th
 
 ---
 
-*Last Updated: 2026 | Maintained by: K-Dense Inc.*
+*Last Updated: 2026 | Maintained by: MedgeAI Inc.*
